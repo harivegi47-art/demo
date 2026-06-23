@@ -1,3 +1,4 @@
 # Demo Header
 
-This is my first practice repo.
+This is my first practice repo.  
+So far things seem simple
